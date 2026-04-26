@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Eshika Biswas</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+<button class="hamburger" id="hamburger" aria-label="Menu"><i class="bi bi-list"></i></button>
+<div class="overlay" id="overlay"></div>
+
+<div class="page-wrap">
+
+  <!-- ══ SIDEBAR ══ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+
+      <div class="portrait-wrap">
+        <a href="index.html">
+          <img class="portrait-img" src="images/profile.jpg" alt="Eshika Biswas"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="portrait-placeholder" style="display:none;"><i class="bi bi-person"></i></div>
+        </a>
+      </div>
+
+      <div class="sidebar-name">Eshika Biswas</div>
+      <div class="sidebar-role">Full Stack Dev · AI Engineer</div>
+
+      <nav class="sidebar-nav">
+        <a href="index.html">About</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="projects.html">Research &amp; Projects</a>
+        <a href="certifications.html">Certifications &amp; Skills</a>
+      </nav>
+
+      <div class="connect-section">
+        <div class="connect-label">Connect with Me</div>
+        <div class="social-links">
+          <a href="https://github.com/Eshika-Biswas" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i> GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/eshika-biswas-651491311/" target="_blank" rel="noopener">
+            <i class="bi bi-linkedin"></i> LinkedIn
+          </a>
+          <a href="mailto:eshikabiswas801@gmail.com">
+            <i class="bi bi-envelope-fill"></i> eshikabiswas801@gmail.com
+          </a>
+          <a href="tel:01624522214">
+            <i class="bi bi-telephone-fill"></i> 01624522214
+          </a>
+        </div>
+        <a class="cv-btn" href="assets/resume-example.pdf" download>
+          <i class="bi bi-download"></i> Download CV
+        </a>
+        <button class="theme-toggle" id="theme-toggle">
+          <i class="bi bi-moon" id="theme-icon"></i>
+          <span id="theme-label">Dark Mode</span>
+        </button>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- ══ MAIN ══ -->
+  <main class="main">
+
+    <!-- ABOUT -->
+    <h2>About Me</h2>
+    <div class="about-hero">
+      <div class="about-intro">
+        <p>I'm <strong>Eshika Biswas</strong> — a full-stack developer and AI engineer from Dhaka, Bangladesh, passionate about building clean, user-centric web applications and intelligent systems.</p>
+        <p>Currently working as an <strong>AI Intern at ACI Limited</strong>, where I contribute to AI-powered frontend systems using React.js within Agile teams, exploring AI integration in user-facing applications.</p>
+        <p>My work spans multi-vendor e-commerce platforms, AI nutrition agents with multi-agent architectures, personal finance tools, and brain MRI generation research using StyleGAN3 and blockchain — giving me a broad view of both product and research engineering.</p>
+        <p>I'm skilled in React.js, Next.js, FastAPI, RAG pipelines, and agentic AI systems. I'm open to production-level roles in full-stack development, AI/ML engineering, and frontend systems.</p>
+      </div>
+      <div class="about-hero-photo">
+        <img src="images/profile.jpg" alt="Eshika Biswas"
+             onerror="this.src=''; this.alt=''; this.style.display='none'">
+      </div>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <h2 id="experience">Professional Experience</h2>
+
+    <div class="entry">
+      <h3>AI Intern, ACI Limited (Dhaka, Bangladesh)</h3>
+      <div class="entry-meta">Dec 2025 – Present</div>
+      <p class="entry-desc">Contributing to AI-powered products at ACI Limited, working at the intersection of modern frontend development and artificial intelligence.</p>
+      <ul>
+        <li>Contributing to AI-powered frontend systems using <strong>React.js</strong>.</li>
+        <li>Working in <strong>Agile teams</strong> to build and iterate on UI dashboards.</li>
+        <li>Exploring AI integration in user-facing applications and real-time systems.</li>
+      </ul>
+    </div>
+
+    <!-- SKILLS PREVIEW -->
+    <h2>Skills</h2>
+
+    <div class="skills-section">
+      <div class="skills-category">Programming Languages</div>
+      <div class="skills-pills">
+        <span class="pill">Python</span>
+        <span class="pill">JavaScript</span>
+        <span class="pill">Java</span>
+        <span class="pill">C++</span>
+      </div>
+
+      <div class="skills-category">Machine Learning & Deep Learning</div>
+      <div class="skills-pills">
+        <span class="pill">TensorFlow</span>
+        <span class="pill">Keras</span>
+        <span class="pill">PyTorch</span>
+        <span class="pill">scikit-learn</span>
+        <span class="pill">NLTK</span>
+        <span class="pill">OpenCV</span>
+        <span class="pill">Scikit-LLM</span>
+      </div>
+
+      <div class="skills-category">Data Analysis & Visualization</div>
+      <div class="skills-pills">
+        <span class="pill">NumPy</span>
+        <span class="pill">Pandas</span>
+      </div>
+
+      <div class="skills-category">LLMs & Generative AI</div>
+      <div class="skills-pills">
+        <span class="pill">Hugging Face</span>
+        <span class="pill">RAG Pipelines</span>
+        <span class="pill">LLaMA</span>
+        <span class="pill">Gemini AI</span>
+      </div>
+
+      <div class="skills-category">Agentic AI & Automation</div>
+      <div class="skills-pills">
+        <span class="pill">CrewAI</span>
+        <span class="pill">n8n</span>
+        <span class="pill">Google ADK</span>
+      </div>
+
+      <div class="skills-category">Backend & Frontend</div>
+      <div class="skills-pills">
+        <span class="pill">FastAPI</span>
+        <span class="pill">Node.js</span>
+        <span class="pill">React.js</span>
+        <span class="pill">Next.js</span>
+        <span class="pill">TypeScript</span>
+        <span class="pill">Tailwind CSS</span>
+        <span class="pill">REST APIs</span>
+      </div>
+
+      <div class="skills-category">Databases</div>
+      <div class="skills-pills">
+        <span class="pill">PostgreSQL</span>
+        <span class="pill">MySQL</span>
+        <span class="pill">MongoDB</span>
+      </div>
+
+      <div class="skills-category">Cloud & MLOps</div>
+      <div class="skills-pills">
+        <span class="pill">Docker</span>
+        <span class="pill">GitHub Actions</span>
+      </div>
+
+      <div class="skills-category">Tools</div>
+      <div class="skills-pills">
+        <span class="pill">Git</span>
+        <span class="pill">GitHub</span>
+        <span class="pill">Linux (Ubuntu)</span>
+        <span class="pill">Kaggle</span>
+        <span class="pill">Roboflow</span>
+        <span class="pill">VS Code</span>
+      </div>
+    </div>
+
+    <footer style="margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.82rem;color:var(--muted);text-align:center;">
+      © <span id="footer-year"></span> Eshika Biswas. All rights reserved.
+    </footer>
+
+  </main>
+</div>
+
+<script src="shared.js"></script>
+</body>
+</html>

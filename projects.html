@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Research & Projects — Eshika Biswas</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+<button class="hamburger" id="hamburger" aria-label="Menu"><i class="bi bi-list"></i></button>
+<div class="overlay" id="overlay"></div>
+
+<div class="page-wrap">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+      <div class="portrait-wrap">
+        <a href="index.html">
+          <img class="portrait-img" src="images/profile.jpg" alt="Eshika Biswas"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="portrait-placeholder" style="display:none;"><i class="bi bi-person"></i></div>
+        </a>
+      </div>
+      <div class="sidebar-name">Eshika Biswas</div>
+      <div class="sidebar-role">Full Stack Dev · AI Engineer</div>
+      <nav class="sidebar-nav">
+        <a href="index.html">About</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="projects.html">Research &amp; Projects</a>
+        <a href="certifications.html">Certifications &amp; Skills</a>
+      </nav>
+      <div class="connect-section">
+        <div class="connect-label">Connect with Me</div>
+        <div class="social-links">
+          <a href="https://github.com/Eshika-Biswas" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+          <a href="https://www.linkedin.com/in/eshika-biswas-651491311/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
+          <a href="mailto:eshikabiswas801@gmail.com"><i class="bi bi-envelope-fill"></i> eshikabiswas801@gmail.com</a>
+          <a href="tel:01624522214"><i class="bi bi-telephone-fill"></i> 01624522214</a>
+        </div>
+        <a class="cv-btn" href="assets/resume-example.pdf" download><i class="bi bi-download"></i> Download CV</a>
+        <button class="theme-toggle" id="theme-toggle">
+          <i class="bi bi-moon" id="theme-icon"></i><span id="theme-label">Dark Mode</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <div class="banner">
+      <div class="banner-placeholder">
+        <div class="banner-text">"Build things that matter."</div>
+      </div>
+    </div>
+
+    <!-- RESEARCH -->
+    <h2>Research</h2>
+
+    <div class="project-item">
+      <div class="project-img-wrap">
+        <img src="images/research.png" alt="Brain MRI Research">
+      </div>
+      <div class="project-body">
+        <div class="project-type">Research Paper · 2025</div>
+        <h3>An Integrated Framework for Synthetic Brain MRI Generation and Secure Sharing using IPFS and Blockchain</h3>
+        <p class="project-desc-text">
+          Developed a secure framework for generating synthetic brain MRI images using StyleGAN3.
+          Implemented decentralised storage using IPFS and designed blockchain-based access control
+          using Hyperledger Fabric. Evaluated model performance with an FID score of 92.01 and built
+          an end-to-end system for secure medical data sharing.
+        </p>
+        <div class="project-links">
+          <a class="proj-link" href="https://github.com/Eshika-Biswas" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i> View Project
+          </a>
+          <span class="proj-link proj-link-muted"><i class="bi bi-hourglass-split"></i> Ongoing</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <h2>Projects</h2>
+
+    <div class="project-item">
+      <div class="project-img-wrap">
+        <img src="images/omninutri.png" alt="OmniNutri Agent">
+      </div>
+      <div class="project-body">
+        <div class="project-type">Project · 2026</div>
+        <h3>OmniNutri Agent</h3>
+        <p class="project-desc-text">
+          An AI-powered nutrition system using FastAPI and PostgreSQL with RAG for intelligent
+          data retrieval. Features a multi-agent architecture (Watcher, Brain, Finder), food
+          image analysis via Gemini AI, smart routing for a unified chatbot experience, and a
+          scalable open-source architecture.
+        </p>
+        <div class="project-links">
+          <a class="proj-link" href="https://github.com/Eshika-Biswas" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i> View Project
+          </a>
+          <a class="proj-link proj-link-demo" href="#" target="_blank" rel="noopener">
+            <i class="bi bi-box-arrow-up-right"></i> Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-item">
+      <div class="project-img-wrap">
+        <img src="images/montera.png" alt="Montera Finance Manager">
+      </div>
+      <div class="project-body">
+        <div class="project-type">Project · 2025</div>
+        <h3>Montera — AI Personal Finance Manager</h3>
+        <p class="project-desc-text">
+          An AI-powered personal finance management system built with Next.js and TypeScript.
+          Features transaction tracking, financial summaries, LLaMA-driven insights, secure
+          serverless APIs, Zustand state management, and a fully responsive UI.
+        </p>
+        <div class="project-links">
+          <a class="proj-link" href="https://github.com/Eshika-Biswas" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i> View Project
+          </a>
+          <a class="proj-link proj-link-demo" href="#" target="_blank" rel="noopener">
+            <i class="bi bi-box-arrow-up-right"></i> Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-item">
+      <div class="project-img-wrap">
+        <img src="images/ecommerce.png" alt="Multi-Vendor E-commerce">
+      </div>
+      <div class="project-body">
+        <div class="project-type">Project · 2025</div>
+        <h3>Multi-Vendor E-commerce System</h3>
+        <p class="project-desc-text">
+          A full-featured multi-vendor marketplace with separate vendor, customer, and admin
+          modules. Includes product CRUD, order management workflows, session-based authentication
+          and access control, and an admin dashboard for system monitoring and management.
+        </p>
+        <div class="project-links">
+          <a class="proj-link" href="https://github.com/Eshika-Biswas" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i> View Project
+          </a>
+          <a class="proj-link proj-link-demo" href="#" target="_blank" rel="noopener">
+            <i class="bi bi-box-arrow-up-right"></i> Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-item">
+      <div class="project-img-wrap">
+        <img src="images/doctor.png" alt="Doctor Portfolio System">
+      </div>
+      <div class="project-body">
+        <div class="project-type">Project · 2026</div>
+        <h3>Doctor Portfolio System</h3>
+        <p class="project-desc-text">
+          An academic portfolio system built for research data presentation. Features smooth
+          animations, an interactive UI, and a fully validated contact form for academic
+          and professional engagement.
+        </p>
+        <div class="project-links">
+          <a class="proj-link" href="https://github.com/Eshika-Biswas" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i> View Project
+          </a>
+          <a class="proj-link proj-link-demo" href="#" target="_blank" rel="noopener">
+            <i class="bi bi-box-arrow-up-right"></i> Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-item">
+      <div class="project-img-wrap">
+        <img src="images/weather.png" alt="Weather App">
+      </div>
+      <div class="project-body">
+        <div class="project-type">Project · 2025</div>
+        <h3>Weather App</h3>
+        <p class="project-desc-text">
+          A responsive weather web app with real-time data via third-party API integration.
+          Supports dynamic city search and displays temperature, humidity, and current
+          weather conditions with a clean, mobile-friendly interface.
+        </p>
+        <div class="project-links">
+          <a class="proj-link" href="https://github.com/Eshika-Biswas" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i> View Project
+          </a>
+          <a class="proj-link proj-link-demo" href="#" target="_blank" rel="noopener">
+            <i class="bi bi-box-arrow-up-right"></i> Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <footer style="margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.82rem;color:var(--muted);text-align:center;">
+      © <span id="footer-year"></span> Eshika Biswas. All rights reserved.
+    </footer>
+  </main>
+</div>
+
+<script src="shared.js"></script>
+</body>
+</html>
